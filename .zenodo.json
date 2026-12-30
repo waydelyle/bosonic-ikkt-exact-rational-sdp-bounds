@@ -1,0 +1,45 @@
+{
+  "title": "Kappa-Free Exact-Rational Dual SDP Bounds for the Large-N Bosonic D-Matrix Yang-Mills (IKKT) Integral (D = 6 to 10)",
+  "upload_type": "dataset",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "description": "217 kappa-free exact-rational (Q) semidefinite programming (SDP) dual certificates and a standalone zero-trust C++20/GMP + Python verifier for planar matrix bootstrap bounds on the quadratic (<tr X^2>) and quartic (<tr X^4>) moments of the large-N bosonic D-matrix Yang-Mills (IKKT) integral across D = 6, 7, 8, 9, 10. All bounds hold under the standard planar-bootstrap assumptions of large-N factorization, unbroken O(D) symmetry, real moments, and existence of the planar limit, with zero kappa ceiling and literal 0/1 stationarity residual across all 8,265 fraction-free Bareiss LDL^T PSD blocks and acyclic Stage-0 proof chains. For D = 7 to 10, a restricted L_max = 16 relaxation narrows the certified intervals by 6.13x to 8.62x (about 6x to 9x) relative to Li and Su (JHEP 12 (2026) 075, Table 5, L_max = 12) and by 3.41x to 4.28x relative to our earlier conditional L_max = 14 release (DOI 10.5281/zenodo.25772646). For D = 6, the gauge-free loop limit stops at L_max = 14 with 2.95x and 2.81x narrowing over Li and Su (1.58x and 1.66x over 10.5281/zenodo.25772646). All 10 intervals strictly improve both endpoints of Table 5 and agree with published large-N Monte Carlo (Kawahara, Nishimura, and Takeuchi, arXiv:0710.2188).",
+  "keywords": [
+    "Yang-Mills matrix integral",
+    "bosonic IKKT model",
+    "matrix bootstrap",
+    "semidefinite programming",
+    "exact rational certificates",
+    "Putinar-Lasserre hierarchy",
+    "large-N limit",
+    "Schwinger-Dyson loop equations"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25772646",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/JHEP12(2026)075",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25195961",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24453868",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

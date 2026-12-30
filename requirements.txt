@@ -1,0 +1,6 @@
+# Optional: python-flint accelerates Python-side rational polynomial assembly;
+# verification/verify_all.py falls back automatically to Python stdlib fractions.Fraction.
+# System requirements: Python 3.10+, C++20 compiler (clang++ or g++), GMP (libgmp).
+# Figure generation (figures/make_diagnostic.py) requires matplotlib and numpy.
+matplotlib>=3.7
+numpy>=1.24
